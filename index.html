@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Alice Callender's Englishkola - A2 Everyday Scenarios Master Trainer</title>
+<title>Everyday Conversations – A2</title>
 
-<!-- Shared Englishkola design tokens (colors, fonts, spacing) — keep this
+<!-- Shared design tokens (colors, fonts, spacing) — keep this
      file alongside index.html; the same file can be reused across other
-     Englishkola apps to keep them all on-brand. -->
+     apps to keep them all on-brand. -->
 <style>
 /* ==========================================================================
    DESIGN TOKENS
@@ -2764,6 +2764,7 @@ body {
 </footer>
 
 
+<script>/* keep saved progress after the storage names changed */try{if(localStorage.getItem('englishkola-a2-everyday-settings-v2')!==null&&localStorage.getItem('poc-a2-everyday-settings-v2')===null){localStorage.setItem('poc-a2-everyday-settings-v2',localStorage.getItem('englishkola-a2-everyday-settings-v2'));localStorage.removeItem('englishkola-a2-everyday-settings-v2')};if(localStorage.getItem('englishkola-a2-everyday-stars-v2')!==null&&localStorage.getItem('poc-a2-everyday-stars-v2')===null){localStorage.setItem('poc-a2-everyday-stars-v2',localStorage.getItem('englishkola-a2-everyday-stars-v2'));localStorage.removeItem('englishkola-a2-everyday-stars-v2')}}catch(e){}</script>
 <script>
 
 /* ---------- Landing page: floating objects on an oval around the title and text ---------- */
@@ -3568,8 +3569,8 @@ function stepTopic(dir) {
 }
 
 /* ---------- Progress stars ---------- */
-const STORE_KEY = "englishkola-a2-everyday-stars-v2";
-const SETTINGS_KEY = "englishkola-a2-everyday-settings-v2";
+const STORE_KEY = "poc-a2-everyday-stars-v2";
+const SETTINGS_KEY = "poc-a2-everyday-settings-v2";
 let progress = {};
 
 function loadProgress() {
